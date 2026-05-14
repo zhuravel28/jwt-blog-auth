@@ -1,0 +1,39 @@
+{
+  "users": [
+    {
+      "id": "85ec5886-e89b-474b-adaa-219cca33ba59",
+      "email": "admin@test.com",
+      "passwordHash": "$2a$10$lDNeN/ZqDoH70ZeqSmDvRO7FW09mOpGQUlYe9N4EpfmHUnW5hmZ8C",
+      "role": "admin",
+      "bio": "Updated blog author profile",
+      "avatarUrl": "https://example.com/new-avatar.png",
+      "createdAt": "2026-05-14T17:23:24.406Z"
+    },
+    {
+      "id": "5fe17f69-e9c1-48e7-9fc4-a8029c9f8de4",
+      "email": "testuser@test.com",
+      "passwordHash": "$2a$10$W2P38mi1IreZ2XWT3iHgp.cpWCh/2xrczB647/OlauTk3.69042GK",
+      "role": "admin",
+      "bio": "Updated bio",
+      "avatarUrl": "https://example.com/avatar.png",
+      "createdAt": "2026-05-14T19:01:02.717Z"
+    }
+  ],
+  "refreshTokens": [
+    {
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg1ZWM1ODg2LWU4OWItNDc0Yi1hZGFhLTIxOWNjYTMzYmE1OSIsInRva2VuSWQiOiIzNmQzNDY2Ni1iOGI3LTRiNjAtOGQ0MC04NjY1NTkyZjAyYzciLCJpYXQiOjE3Nzg3Nzk0MzcsImV4cCI6MTc3OTM4NDIzN30.j3LIHgvb9ehj4Q6UufYZZOJjYDHNYUJ_OSTqU-hIz8Y",
+      "userId": "85ec5886-e89b-474b-adaa-219cca33ba59",
+      "createdAt": "2026-05-14T17:23:57.305Z"
+    },
+    {
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg1ZWM1ODg2LWU4OWItNDc0Yi1hZGFhLTIxOWNjYTMzYmE1OSIsInRva2VuSWQiOiJmMDUwMjc3My03YzgzLTQ3YzctOWRhZC1lMjE5YWZmOTMyODQiLCJpYXQiOjE3Nzg3Nzk1NDksImV4cCI6MTc3OTM4NDM0OX0.qRkkTj0282OB2NumdBH9IosqmxDHMYF2F_DSst6hFIo",
+      "userId": "85ec5886-e89b-474b-adaa-219cca33ba59",
+      "createdAt": "2026-05-14T17:25:49.702Z"
+    },
+    {
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjVmZTE3ZjY5LWU5YzEtNDhlNy05ZmM0LWE4MDI5YzlmOGRlNCIsInRva2VuSWQiOiIzMjQwNTkyNi0xNWQzLTQyYzUtODRlNi0xYzZjMDAzOGJlMzQiLCJpYXQiOjE3Nzg3ODU1OTgsImV4cCI6MTc3OTM5MDM5OH0.xYSH533AL9L5ByTJll-ct248PA3259_2pIr0laaMEzE",
+      "userId": "5fe17f69-e9c1-48e7-9fc4-a8029c9f8de4",
+      "createdAt": "2026-05-14T19:06:38.698Z"
+    }
+  ]
+}
